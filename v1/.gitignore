@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-logs/
-screenshots/
-output/
-.env
-*.log
-.venv/
-venv/
