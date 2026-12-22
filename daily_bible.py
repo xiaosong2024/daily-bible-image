@@ -321,7 +321,7 @@ def main():
     log(f'文本已保存: {txt_path}')
     log(f'LINES={len(lines)} CHARS={sum(len(x) for x in lines)}')
 
-    # 最后打印图片绝对路径，方便 run_v2.py 解析。
+    # 最后打印图片绝对路径，方便 run_daily.py 解析。
     print(img_path)
     return img_path
 
