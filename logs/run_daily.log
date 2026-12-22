@@ -1,0 +1,360 @@
+[2026-12-15 15:34:25] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 15:34:28]   [子进程] [2026-12-15 15:34:26] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 15:34:28]   [子进程] [2026-12-15 15:34:26] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 15:34:28]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 15:34:28]   [子进程] [2026-12-15 15:34:28] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.png
+[2026-12-15 15:34:28]   [子进程] [2026-12-15 15:34:28] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.txt
+[2026-12-15 15:34:28]   [子进程] [2026-12-15 15:34:28] LINES=14 CHARS=2137
+[2026-12-15 15:34:28]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.png
+[2026-12-15 15:34:28] 子进程退出码: 0
+[2026-12-15 15:34:28] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.png
+[2026-12-15 15:34:28] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:30] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.png, send=False
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:30] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153430_start.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153433_wechat_activated.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:33] 已激活微信窗口: Weixin
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:34] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:37] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153437_after_search.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:38] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:41] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153440_after_open_group.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:41] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:43] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153443_wechat_activated.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:43] 已激活微信窗口: Weixin
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:44] 点击图片/文件按钮: x=762, y=893, window=(401,140,1519,949)
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:46] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153446_after_click_image_button.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:54] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153454_file_dialog_not_found.png
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:54] 微信发送失败:
+[2026-12-15 15:34:55]   [子进程] Traceback (most recent call last):
+[2026-12-15 15:34:55]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 836, in main
+[2026-12-15 15:34:55]   [子进程]     choose_image(args.image)
+[2026-12-15 15:34:55]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 724, in choose_image
+[2026-12-15 15:34:55]   [子进程]     dialog = wait_file_dialog()
+[2026-12-15 15:34:55]   [子进程]              ^^^^^^^^^^^^^^^^^^
+[2026-12-15 15:34:55]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 693, in wait_file_dialog
+[2026-12-15 15:34:55]   [子进程]     raise RuntimeError("点击图片按钮后未检测到文件选择对话框")
+[2026-12-15 15:34:55]   [子进程] RuntimeError: 点击图片按钮后未检测到文件选择对话框
+[2026-12-15 15:34:55]   [子进程] 
+[2026-12-15 15:34:55]   [子进程] [2026-12-15 15:34:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153454_error.png
+[2026-12-15 15:34:55] 子进程退出码: 1
+[2026-12-15 15:34:55] 微信发送失败（退出码 1）。请查看 logs/wechat_sender.log 与 screenshots/ 目录。
+[2026-12-15 15:34:59] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 15:35:01]   [子进程] [2026-12-15 15:35:00] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 15:35:01]   [子进程] [2026-12-15 15:35:00] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 15:35:01]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 15:35:01]   [子进程] [2026-12-15 15:35:01] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.png
+[2026-12-15 15:35:01]   [子进程] [2026-12-15 15:35:01] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.txt
+[2026-12-15 15:35:01]   [子进程] [2026-12-15 15:35:01] LINES=14 CHARS=2137
+[2026-12-15 15:35:01]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.png
+[2026-12-15 15:35:01] 子进程退出码: 0
+[2026-12-15 15:35:01] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.png
+[2026-12-15 15:35:01] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:02] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.png, send=False
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:02] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153502_start.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:05] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153504_wechat_activated.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:05] 已激活微信窗口: Weixin
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:06] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:09] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153509_after_search.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:10] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:12] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153512_after_open_group.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:12] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:14] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153514_wechat_activated.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:15] 已激活微信窗口: Weixin
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:16] 点击图片/文件按钮: x=762, y=893, window=(401,140,1519,949)
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153517_after_click_image_button.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153526_file_dialog_not_found.png
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:26] 微信发送失败:
+[2026-12-15 15:35:26]   [子进程] Traceback (most recent call last):
+[2026-12-15 15:35:26]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 836, in main
+[2026-12-15 15:35:26]   [子进程]     choose_image(args.image)
+[2026-12-15 15:35:26]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 724, in choose_image
+[2026-12-15 15:35:26]   [子进程]     dialog = wait_file_dialog()
+[2026-12-15 15:35:26]   [子进程]              ^^^^^^^^^^^^^^^^^^
+[2026-12-15 15:35:26]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 693, in wait_file_dialog
+[2026-12-15 15:35:26]   [子进程]     raise RuntimeError("点击图片按钮后未检测到文件选择对话框")
+[2026-12-15 15:35:26]   [子进程] RuntimeError: 点击图片按钮后未检测到文件选择对话框
+[2026-12-15 15:35:26]   [子进程] 
+[2026-12-15 15:35:26]   [子进程] [2026-12-15 15:35:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153526_error.png
+[2026-12-15 15:35:26] 子进程退出码: 1
+[2026-12-15 15:35:26] 微信发送失败（退出码 1）。请查看 logs/wechat_sender.log 与 screenshots/ 目录。
+[2026-12-15 16:43:39] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 16:43:42]   [子进程] [2026-12-15 16:43:40] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 16:43:42]   [子进程] [2026-12-15 16:43:41] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 16:43:42]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 16:43:42]   [子进程] [2026-12-15 16:43:42] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png
+[2026-12-15 16:43:42]   [子进程] [2026-12-15 16:43:42] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.txt
+[2026-12-15 16:43:42]   [子进程] [2026-12-15 16:43:42] LINES=14 CHARS=2137
+[2026-12-15 16:43:42]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png
+[2026-12-15 16:43:42] 子进程退出码: 0
+[2026-12-15 16:43:42] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png
+[2026-12-15 16:43:42] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:42] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png, send=False
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:43] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164342_start.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:45] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164345_wechat_activated.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:45] 已激活微信窗口: Weixin
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:46] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164349_after_search.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:50] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:52] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164352_after_open_group.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:52] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164355_wechat_activated.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:55] 已激活微信窗口: Weixin
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:43:57] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:44:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164401_after_clipboard_paste.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:44:01] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:44:01] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 16:44:01]   [子进程] [2026-12-15 16:44:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164401_dry_run_ready.png
+[2026-12-15 16:44:01] 子进程退出码: 0
+[2026-12-15 16:44:01] 编排完成：当前为 dry-run，图片已放入微信输入框但未发送；确认无误后加 --send 真实发送。
+[2026-12-15 16:44:13] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 16:44:14]   [子进程] [2026-12-15 16:44:13] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 16:44:14]   [子进程] [2026-12-15 16:44:13] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 16:44:14]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 16:44:14]   [子进程] [2026-12-15 16:44:14] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png
+[2026-12-15 16:44:14]   [子进程] [2026-12-15 16:44:14] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.txt
+[2026-12-15 16:44:14]   [子进程] [2026-12-15 16:44:14] LINES=14 CHARS=2137
+[2026-12-15 16:44:14]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png
+[2026-12-15 16:44:14] 子进程退出码: 0
+[2026-12-15 16:44:14] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png
+[2026-12-15 16:44:14] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png --send
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:15] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png, send=True
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164415_start.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164417_wechat_activated.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:18] 已激活微信窗口: Weixin
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:19] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:22] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164421_after_search.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:22] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:25] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164425_after_open_group.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:25] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:27] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164427_wechat_activated.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:27] 已激活微信窗口: Weixin
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:29] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164433_after_clipboard_paste.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:33] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:33] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:37] 点击Send 按钮: x=1295, y=815, window=(401,140,1519,949)
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:40] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164440_after_send.png
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:40] 已点击发送。
+[2026-12-15 16:44:40]   [子进程] [2026-12-15 16:44:40] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:44:40] 子进程退出码: 0
+[2026-12-15 16:44:40] 编排完成：已真实发送，请在群内核对图片是否收到。
+[2026-12-15 16:44:52] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 16:44:54]   [子进程] [2026-12-15 16:44:53] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 16:44:54]   [子进程] [2026-12-15 16:44:53] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 16:44:54]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 16:44:54]   [子进程] [2026-12-15 16:44:54] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png
+[2026-12-15 16:44:54]   [子进程] [2026-12-15 16:44:54] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.txt
+[2026-12-15 16:44:54]   [子进程] [2026-12-15 16:44:54] LINES=14 CHARS=2137
+[2026-12-15 16:44:54]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png
+[2026-12-15 16:44:54] 子进程退出码: 0
+[2026-12-15 16:44:54] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png
+[2026-12-15 16:44:54] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png --send
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:44:54] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png, send=True
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:44:54] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164454_start.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:44:57] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164457_wechat_activated.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:44:57] 已激活微信窗口: Weixin
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:44:58] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164501_after_search.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:02] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:04] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164504_after_open_group.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:04] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:07] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164507_wechat_activated.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:07] 已激活微信窗口: Weixin
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:09] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:13] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164513_after_clipboard_paste.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:13] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:13] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:17] 点击Send 按钮: x=1295, y=815, window=(401,140,1519,949)
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:20] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164519_after_send.png
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:20] 已点击发送。
+[2026-12-15 16:45:20]   [子进程] [2026-12-15 16:45:20] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:45:20] 子进程退出码: 0
+[2026-12-15 16:45:20] 编排完成：已真实发送，请在群内核对图片是否收到。
+[2026-12-15 16:54:38] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 16:54:39]   [子进程] [2026-12-15 16:54:38] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 16:54:39]   [子进程] [2026-12-15 16:54:38] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 16:54:39]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 16:54:39]   [子进程] [2026-12-15 16:54:39] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png
+[2026-12-15 16:54:39]   [子进程] [2026-12-15 16:54:39] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.txt
+[2026-12-15 16:54:39]   [子进程] [2026-12-15 16:54:39] LINES=14 CHARS=2137
+[2026-12-15 16:54:39]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png
+[2026-12-15 16:54:39] 子进程退出码: 0
+[2026-12-15 16:54:39] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png
+[2026-12-15 16:54:39] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png --send
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:40] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png, send=True
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:40] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165440_start.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:42] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165442_wechat_activated.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:43] 已激活微信窗口: Weixin
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:44] 点击搜索图标: x=872, y=307, window=(783,272,1133,747)
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165447_after_search.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:48] 点击第一个群搜索结果: x=909, y=366, window=(783,272,1133,747)
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165450_after_open_group.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:50] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165452_wechat_activated.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:53] 已激活微信窗口: Weixin
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:55] 点击聊天输入框: x=940, y=652, window=(783,272,1133,747)
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:59] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165459_after_clipboard_paste.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:59] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:54:59] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:05] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165504_wechat_activated.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:06] 已激活微信窗口: Weixin
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:08] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:08] 发送前前台窗口: hwnd=789334, title='Weixin'
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:11] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165511_after_send_enter.png
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:11] 已按 Enter 尝试发送，请查看截图和微信群确认。
+[2026-12-15 16:55:11]   [子进程] [2026-12-15 16:55:11] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:55:11] 子进程退出码: 0
+[2026-12-15 16:55:11] 编排完成：已真实发送，请在群内核对图片是否收到。
+[2026-12-15 16:55:15] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 16:55:17]   [子进程] [2026-12-15 16:55:16] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 16:55:17]   [子进程] [2026-12-15 16:55:16] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 16:55:17]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 16:55:17]   [子进程] [2026-12-15 16:55:17] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png
+[2026-12-15 16:55:17]   [子进程] [2026-12-15 16:55:17] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.txt
+[2026-12-15 16:55:17]   [子进程] [2026-12-15 16:55:17] LINES=14 CHARS=2137
+[2026-12-15 16:55:17]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png
+[2026-12-15 16:55:17] 子进程退出码: 0
+[2026-12-15 16:55:17] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png
+[2026-12-15 16:55:17] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png --send
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:17] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png, send=True
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165517_start.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:20] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165520_wechat_activated.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:20] 已激活微信窗口: Weixin
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:21] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:24] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165524_after_search.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:25] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:28] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165528_after_open_group.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:28] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:30] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165530_wechat_activated.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:31] 已激活微信窗口: Weixin
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:32] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:36] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165536_after_clipboard_paste.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:36] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:36] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:42] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165542_wechat_activated.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:42] 已激活微信窗口: Weixin
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:45] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:45] 发送前前台窗口: hwnd=789334, title='Weixin'
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165547_after_send_enter.png
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:47] 已按 Enter 尝试发送，请查看截图和微信群确认。
+[2026-12-15 16:55:47]   [子进程] [2026-12-15 16:55:47] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:55:47] 子进程退出码: 0
+[2026-12-15 16:55:47] 编排完成：已真实发送，请在群内核对图片是否收到。
+[2026-12-15 21:08:43] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 21:08:45]   [子进程] [2026-12-15 21:08:44] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 21:08:45]   [子进程] [2026-12-15 21:08:44] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 21:08:45]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 21:08:45]   [子进程] [2026-12-15 21:08:45] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.png
+[2026-12-15 21:08:45]   [子进程] [2026-12-15 21:08:45] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.txt
+[2026-12-15 21:08:45]   [子进程] [2026-12-15 21:08:45] LINES=14 CHARS=2137
+[2026-12-15 21:08:45]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.png
+[2026-12-15 21:08:45] 子进程退出码: 0
+[2026-12-15 21:08:45] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.png
+[2026-12-15 21:08:45] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.png
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:46] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.png, send=False, debug_mouse=False, step_through=False
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:46] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210846_start.png
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:47] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210849_wechat_activated.png
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:49] 已激活微信窗口: Weixin
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210849_wechat_window_invalid.png
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:50] 微信发送失败:
+[2026-12-15 21:08:50]   [子进程] Traceback (most recent call last):
+[2026-12-15 21:08:50]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 1505, in main
+[2026-12-15 21:08:50]   [子进程]     search_group(args.group)
+[2026-12-15 21:08:50]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 999, in search_group
+[2026-12-15 21:08:50]   [子进程]     validate_wechat_window(window, "搜索群")
+[2026-12-15 21:08:50]   [子进程]   File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 931, in validate_wechat_window
+[2026-12-15 21:08:50]   [子进程]     raise RuntimeError(
+[2026-12-15 21:08:50]   [子进程] RuntimeError: 搜索群前选中的微信窗口尺寸异常: size=(350, 475), rect=(783,272,1133,747)。可能选中了隐藏/辅助窗口。候选窗口:
+[2026-12-15 21:08:50]   [子进程] hwnd=264304, title='Weixin', class='mmui::LoginWindow', rect=(783, 272, 1133, 747), size=(350, 475)
+[2026-12-15 21:08:50]   [子进程] 
+[2026-12-15 21:08:50]   [子进程] [2026-12-15 21:08:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210850_error.png
+[2026-12-15 21:08:50] 子进程退出码: 1
+[2026-12-15 21:08:50] 微信发送失败（退出码 1）。请查看 logs/wechat_sender.log 与 screenshots/ 目录。
+[2026-12-15 21:09:12] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 21:09:14]   [子进程] [2026-12-15 21:09:12] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 21:09:14]   [子进程] [2026-12-15 21:09:12] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 21:09:14]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 21:09:14]   [子进程] [2026-12-15 21:09:14] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png
+[2026-12-15 21:09:14]   [子进程] [2026-12-15 21:09:14] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.txt
+[2026-12-15 21:09:14]   [子进程] [2026-12-15 21:09:14] LINES=14 CHARS=2137
+[2026-12-15 21:09:14]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png
+[2026-12-15 21:09:14] 子进程退出码: 0
+[2026-12-15 21:09:14] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png
+[2026-12-15 21:09:14] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:14] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png, send=False, debug_mouse=False, step_through=False
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:14] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210914_start.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:15] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210917_wechat_activated.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:18] 已激活微信窗口: Weixin
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:19] 点击搜索图标: x=647, y=213, window=(362,153,1480,962)
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:22] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_210921_after_search.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:23] 点击第一个群搜索结果: x=764, y=313, window=(362,153,1480,962)
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_210925_after_open_group.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:26] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:26] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:28] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210928_wechat_activated.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:29] 已激活微信窗口: Weixin
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:30] 点击聊天输入框: x=865, y=800, window=(362,153,1480,962)
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:34] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_210934_after_clipboard_paste.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:34] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:34] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 21:09:35]   [子进程] [2026-12-15 21:09:35] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210934_dry_run_ready.png
+[2026-12-15 21:09:35] 子进程退出码: 0
+[2026-12-15 21:09:35] 编排完成：当前为 dry-run，图片已放入微信输入框但未发送；确认无误后加 --send 真实发送。
+[2026-12-15 21:10:50] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 21:10:52]   [子进程] [2026-12-15 21:10:51] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 21:10:52]   [子进程] [2026-12-15 21:10:51] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 21:10:52]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 21:10:52]   [子进程] [2026-12-15 21:10:52] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png
+[2026-12-15 21:10:52]   [子进程] [2026-12-15 21:10:52] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.txt
+[2026-12-15 21:10:52]   [子进程] [2026-12-15 21:10:52] LINES=14 CHARS=2137
+[2026-12-15 21:10:52]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png
+[2026-12-15 21:10:52] 子进程退出码: 0
+[2026-12-15 21:10:52] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png
+[2026-12-15 21:10:52] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:10:53] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png, send=False, debug_mouse=False, step_through=False
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:10:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211053_start.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:10:54] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:10:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211056_wechat_activated.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:10:56] 已激活微信窗口: Weixin
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:10:57] 点击搜索图标: x=647, y=213, window=(362,153,1480,962)
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211100_after_search.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:01] 点击第一个群搜索结果: x=764, y=313, window=(362,153,1480,962)
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:04] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211103_after_open_group.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:04] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:04] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:06] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211106_wechat_activated.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:08] 已激活微信窗口: Weixin
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:11] 点击聊天输入框: x=865, y=800, window=(362,153,1480,962)
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211115_after_clipboard_paste.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:15] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:15] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 21:11:15]   [子进程] [2026-12-15 21:11:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211115_dry_run_ready.png
+[2026-12-15 21:11:15] 子进程退出码: 0
+[2026-12-15 21:11:15] 编排完成：当前为 dry-run，图片已放入微信输入框但未发送；确认无误后加 --send 真实发送。
+[2026-12-15 21:16:11] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 21:16:13]   [子进程] [2026-12-15 21:16:12] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 21:16:13]   [子进程] [2026-12-15 21:16:12] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 21:16:13]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 21:16:13]   [子进程] [2026-12-15 21:16:13] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211612.png
+[2026-12-15 21:16:13]   [子进程] [2026-12-15 21:16:13] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211612.txt
+[2026-12-15 21:16:13]   [子进程] [2026-12-15 21:16:13] LINES=14 CHARS=2137
+[2026-12-15 21:16:13]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211612.png
+[2026-12-15 21:16:13] 子进程退出码: 0
+[2026-12-15 21:16:13] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211612.png
+[2026-12-15 21:16:13] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211612.png --debug-mouse
+[2026-12-15 21:16:19] 子进程退出码: 1
+[2026-12-15 21:16:19] 微信发送失败（退出码 1）。请查看 logs/wechat_sender.log 与 screenshots/ 目录。
+[2026-12-15 21:16:43] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\daily_bible.py
+[2026-12-15 21:16:44]   [子进程] [2026-12-15 21:16:43] 未指定 --date，默认生成明天内容: 2026年12月16日
+[2026-12-15 21:16:44]   [子进程] [2026-12-15 21:16:43] 找到目标日期链接: date=2026年12月16日 pid=1251 text= 12月16日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1251
+[2026-12-15 21:16:44]   [子进程] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-15 21:16:44]   [子进程] [2026-12-15 21:16:44] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png
+[2026-12-15 21:16:44]   [子进程] [2026-12-15 21:16:44] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.txt
+[2026-12-15 21:16:44]   [子进程] [2026-12-15 21:16:44] LINES=14 CHARS=2137
+[2026-12-15 21:16:44]   [子进程] C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png
+[2026-12-15 21:16:44] 子进程退出码: 0
+[2026-12-15 21:16:44] 本次待发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png
+[2026-12-15 21:16:44] 执行命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py --group 每日读经测试群 --image C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png --debug-mouse
+[2026-12-15 21:17:10] 子进程退出码: 0
+[2026-12-15 21:17:10] 编排完成：当前为 dry-run，图片已放入微信输入框但未发送；确认无误后加 --send 真实发送。

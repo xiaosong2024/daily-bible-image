@@ -1,0 +1,535 @@
+[2026-12-14 23:06:59] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:06:59] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230659_start.png
+[2026-12-14 23:07:00] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 196, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 121, in search_group
+    window = activate_wechat()
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 95, in activate_wechat
+    window = find_wechat_window()
+             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 88, in find_wechat_window
+    candidates.sort(key=lambda c: (not bool(c.Name), not c.IsVisible))
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 88, in <lambda>
+    candidates.sort(key=lambda c: (not bool(c.Name), not c.IsVisible))
+                                                         ^^^^^^^^^^^
+AttributeError: 'WindowControl' object has no attribute 'IsVisible'
+
+[2026-12-14 23:07:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230700_error.png
+[2026-12-14 23:07:11] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:07:11] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230711_start.png
+[2026-12-14 23:07:14] 已激活微信窗口: Weixin
+[2026-12-14 23:07:19] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230719_after_search.png
+[2026-12-14 23:07:21] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230721_after_open_group.png
+[2026-12-14 23:07:21] 已尝试打开群聊: 每日读经测试群
+[2026-12-14 23:07:24] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230724_after_paste_image.png
+[2026-12-14 23:07:24] 已尝试把图片放入输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png
+[2026-12-14 23:07:24] dry-run 完成：图片已尝试放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-14 23:07:24] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230724_dry_run_ready.png
+[2026-12-14 23:08:14] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:08:14] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230814_start.png
+[2026-12-14 23:08:16] 已激活微信窗口: Weixin
+[2026-12-14 23:08:18] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 332, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 239, in search_group
+    click_search_icon(window)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 194, in click_search_icon
+    x = int(rect.left + rect.width * 0.255)
+                        ~~~~~~~~~~~^~~~~~~
+TypeError: unsupported operand type(s) for *: 'method' and 'float'
+
+[2026-12-14 23:08:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230818_error.png
+[2026-12-14 23:08:32] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:08:32] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230832_start.png
+[2026-12-14 23:08:34] 已激活微信窗口: Weixin
+[2026-12-14 23:08:35] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 339, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 246, in search_group
+    click_search_icon(window)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 201, in click_search_icon
+    x = int(rect.left + rect.width * 0.255)
+                        ~~~~~~~~~~~^~~~~~~
+TypeError: unsupported operand type(s) for *: 'method' and 'float'
+
+[2026-12-14 23:08:35] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230835_error.png
+[2026-12-14 23:08:47] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:08:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230847_start.png
+[2026-12-14 23:08:49] 已激活微信窗口: Weixin
+[2026-12-14 23:08:52] 已点击搜索图标: x=510, y=82
+[2026-12-14 23:08:53] 未定位到搜索框，已点击搜索图标并继续尝试键盘输入
+[2026-12-14 23:08:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230856_after_search.png
+[2026-12-14 23:09:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230859_after_open_group.png
+[2026-12-14 23:09:00] 已尝试打开群聊: 每日读经测试群；当前窗口识别标题: Weixin
+[2026-12-14 23:09:00] 警告：当前窗口标题未识别到目标群名，需要查看截图确认，暂不继续发送。
+[2026-12-14 23:09:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230900_group_mismatch.png
+[2026-12-14 23:09:00] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 348, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 286, in search_group
+    raise RuntimeError(f"未能确认已打开目标群：期望={group_name}，识别标题={title}")
+RuntimeError: 未能确认已打开目标群：期望=每日读经测试群，识别标题=Weixin
+
+[2026-12-14 23:09:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_230900_error.png
+[2026-12-14 23:13:20] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:13:20] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231320_start.png
+[2026-12-14 23:13:23] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231323_wechat_activated.png
+[2026-12-14 23:13:23] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231323_login_check.png
+[2026-12-14 23:13:25] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231325_after_login_confirm.png
+[2026-12-14 23:13:25] 已激活微信窗口: Weixin
+[2026-12-14 23:13:26] 点击搜索图标: x=510, y=82, window=(134,12,1612,951)
+[2026-12-14 23:13:29] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231329_after_search.png
+[2026-12-14 23:13:30] 点击第一个群搜索结果: x=666, y=197, window=(134,12,1612,951)
+[2026-12-14 23:13:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231333_after_open_group.png
+[2026-12-14 23:13:33] 已尝试打开群聊: 每日读经测试群
+[2026-12-14 23:13:35] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231335_wechat_activated.png
+[2026-12-14 23:13:35] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231335_login_check.png
+[2026-12-14 23:13:38] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231338_after_login_confirm.png
+[2026-12-14 23:13:38] 已激活微信窗口: Weixin
+[2026-12-14 23:13:39] 点击图片/文件按钮: x=496, y=796, window=(134,12,1612,951)
+[2026-12-14 23:13:40] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231340_after_click_image_button.png
+[2026-12-14 23:13:45] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231345_after_select_image.png
+[2026-12-14 23:13:45] 已在文件选择框选择图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png
+[2026-12-14 23:13:45] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-14 23:13:45] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231345_dry_run_ready.png
+[2026-12-14 23:15:01] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:15:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231501_start.png
+[2026-12-14 23:15:04] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231504_wechat_activated.png
+[2026-12-14 23:15:05] 已激活微信窗口: Weixin
+[2026-12-14 23:15:06] 点击搜索图标: x=874, y=308, window=(785,273,1135,748)
+[2026-12-14 23:15:09] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231509_after_search.png
+[2026-12-14 23:15:10] 点击第一个群搜索结果: x=911, y=367, window=(785,273,1135,748)
+[2026-12-14 23:15:12] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231512_after_open_group.png
+[2026-12-14 23:15:12] 已尝试打开群聊: 每日读经测试群
+[2026-12-14 23:15:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231515_wechat_activated.png
+[2026-12-14 23:15:15] 已激活微信窗口: Weixin
+[2026-12-14 23:15:16] 点击图片/文件按钮: x=870, y=669, window=(785,273,1135,748)
+[2026-12-14 23:15:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231518_after_click_image_button.png
+[2026-12-14 23:15:27] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231526_file_dialog_not_found.png
+[2026-12-14 23:15:27] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 385, in main
+    choose_image(args.image)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 327, in choose_image
+    dialog = wait_file_dialog()
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 315, in wait_file_dialog
+    raise RuntimeError("点击图片按钮后未检测到文件选择对话框")
+RuntimeError: 点击图片按钮后未检测到文件选择对话框
+
+[2026-12-14 23:15:27] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231527_error.png
+[2026-12-14 23:17:36] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:17:36] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231736_start.png
+[2026-12-14 23:17:39] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231739_wechat_activated.png
+[2026-12-14 23:17:40] 已激活微信窗口: Weixin
+[2026-12-14 23:17:41] 点击搜索图标: x=510, y=82, window=(134,12,1612,951)
+[2026-12-14 23:17:44] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231744_after_search.png
+[2026-12-14 23:17:45] 点击第一个群搜索结果: x=666, y=197, window=(134,12,1612,951)
+[2026-12-14 23:17:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231747_after_open_group.png
+[2026-12-14 23:17:47] 已尝试打开群聊: 每日读经测试群
+[2026-12-14 23:17:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231749_wechat_activated.png
+[2026-12-14 23:17:50] 已激活微信窗口: Weixin
+[2026-12-14 23:17:51] 点击图片/文件按钮: x=496, y=796, window=(134,12,1612,951)
+[2026-12-14 23:17:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231752_after_click_image_button.png
+[2026-12-14 23:18:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231801_file_dialog_not_found.png
+[2026-12-14 23:18:01] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 400, in main
+    choose_image(args.image)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 342, in choose_image
+    dialog = wait_file_dialog()
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 330, in wait_file_dialog
+    raise RuntimeError("点击图片按钮后未检测到文件选择对话框")
+RuntimeError: 点击图片按钮后未检测到文件选择对话框
+
+[2026-12-14 23:18:02] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231801_error.png
+[2026-12-14 23:18:25] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231825_wechat_activated.png
+[2026-12-14 23:18:26] 已激活微信窗口: Weixin
+[2026-12-14 23:18:27] 点击图片/文件按钮: x=496, y=861, window=(134,12,1612,951)
+[2026-12-14 23:18:29] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231829_after_click_image_button.png
+[2026-12-14 23:18:30] 已检测到文件选择对话框: output - File Explorer
+[2026-12-14 23:18:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231849_wechat_activated.png
+[2026-12-14 23:18:50] 已激活微信窗口: Weixin
+[2026-12-14 23:18:51] 点击图片/文件按钮: x=611, y=887, window=(134,12,1612,951)
+[2026-12-14 23:18:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231853_after_click_image_button.png
+[2026-12-14 23:18:54] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231854_manual_image_click_test.png
+[2026-12-14 23:19:21] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231921_file_dialog_not_found.png
+[2026-12-14 23:19:40] 已检测到文件选择对话框: Select File
+[2026-12-14 23:19:43] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231943_wechat_activated.png
+[2026-12-14 23:19:44] 已激活微信窗口: Weixin
+[2026-12-14 23:19:45] 点击图片/文件按钮: x=611, y=887, window=(134,12,1612,951)
+[2026-12-14 23:19:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231947_after_click_image_button.png
+[2026-12-14 23:19:47] 已检测到文件选择对话框: Select File
+[2026-12-14 23:19:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231949_file_path_pasted.png
+[2026-12-14 23:19:52] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_231952_after_select_image.png
+[2026-12-14 23:19:52] 已在文件选择框选择图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png
+[2026-12-14 23:20:10] 已检测到文件选择对话框: Select File
+[2026-12-14 23:20:12] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232012_wechat_activated.png
+[2026-12-14 23:20:13] 已激活微信窗口: Weixin
+[2026-12-14 23:20:14] 点击图片/文件按钮: x=611, y=887, window=(134,12,1612,951)
+[2026-12-14 23:20:16] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232016_after_click_image_button.png
+[2026-12-14 23:20:16] 已检测到文件选择对话框: Select File
+[2026-12-14 23:20:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232018_file_path_pasted.png
+[2026-12-14 23:20:22] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232021_after_select_image.png
+[2026-12-14 23:20:22] 已在文件选择框选择图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png
+[2026-12-14 23:20:33] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png, send=False
+[2026-12-14 23:20:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232033_start.png
+[2026-12-14 23:20:36] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232035_wechat_activated.png
+[2026-12-14 23:20:36] 已激活微信窗口: Weixin
+[2026-12-14 23:20:37] 点击搜索图标: x=510, y=82, window=(134,12,1612,951)
+[2026-12-14 23:20:40] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232040_after_search.png
+[2026-12-14 23:20:41] 点击第一个群搜索结果: x=666, y=197, window=(134,12,1612,951)
+[2026-12-14 23:20:43] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232043_after_open_group.png
+[2026-12-14 23:20:43] 已尝试打开群聊: 每日读经测试群
+[2026-12-14 23:20:46] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232046_wechat_activated.png
+[2026-12-14 23:20:47] 已激活微信窗口: Weixin
+[2026-12-14 23:20:47] 点击图片/文件按钮: x=611, y=887, window=(134,12,1612,951)
+[2026-12-14 23:20:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232049_after_click_image_button.png
+[2026-12-14 23:20:50] 已检测到文件选择对话框: Select File
+[2026-12-14 23:20:52] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232052_file_path_pasted.png
+[2026-12-14 23:20:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232055_after_select_image.png
+[2026-12-14 23:20:55] 已在文件选择框选择图片: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261214_225920.png
+[2026-12-14 23:20:55] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-14 23:20:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261214_232055_dry_run_ready.png
+[2026-12-15 15:34:30] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153427.png, send=False
+[2026-12-15 15:34:30] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153430_start.png
+[2026-12-15 15:34:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153433_wechat_activated.png
+[2026-12-15 15:34:33] 已激活微信窗口: Weixin
+[2026-12-15 15:34:34] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 15:34:37] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153437_after_search.png
+[2026-12-15 15:34:38] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 15:34:41] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153440_after_open_group.png
+[2026-12-15 15:34:41] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 15:34:43] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153443_wechat_activated.png
+[2026-12-15 15:34:43] 已激活微信窗口: Weixin
+[2026-12-15 15:34:44] 点击图片/文件按钮: x=762, y=893, window=(401,140,1519,949)
+[2026-12-15 15:34:46] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153446_after_click_image_button.png
+[2026-12-15 15:34:54] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153454_file_dialog_not_found.png
+[2026-12-15 15:34:54] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 836, in main
+    choose_image(args.image)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 724, in choose_image
+    dialog = wait_file_dialog()
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 693, in wait_file_dialog
+    raise RuntimeError("点击图片按钮后未检测到文件选择对话框")
+RuntimeError: 点击图片按钮后未检测到文件选择对话框
+
+[2026-12-15 15:34:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153454_error.png
+[2026-12-15 15:35:02] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_153500.png, send=False
+[2026-12-15 15:35:02] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153502_start.png
+[2026-12-15 15:35:05] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153504_wechat_activated.png
+[2026-12-15 15:35:05] 已激活微信窗口: Weixin
+[2026-12-15 15:35:06] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 15:35:09] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153509_after_search.png
+[2026-12-15 15:35:10] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 15:35:12] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153512_after_open_group.png
+[2026-12-15 15:35:12] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 15:35:14] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153514_wechat_activated.png
+[2026-12-15 15:35:15] 已激活微信窗口: Weixin
+[2026-12-15 15:35:16] 点击图片/文件按钮: x=762, y=893, window=(401,140,1519,949)
+[2026-12-15 15:35:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153517_after_click_image_button.png
+[2026-12-15 15:35:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153526_file_dialog_not_found.png
+[2026-12-15 15:35:26] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 836, in main
+    choose_image(args.image)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 724, in choose_image
+    dialog = wait_file_dialog()
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 693, in wait_file_dialog
+    raise RuntimeError("点击图片按钮后未检测到文件选择对话框")
+RuntimeError: 点击图片按钮后未检测到文件选择对话框
+
+[2026-12-15 15:35:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_153526_error.png
+[2026-12-15 16:43:42] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png, send=False
+[2026-12-15 16:43:43] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164342_start.png
+[2026-12-15 16:43:45] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164345_wechat_activated.png
+[2026-12-15 16:43:45] 已激活微信窗口: Weixin
+[2026-12-15 16:43:46] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:43:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164349_after_search.png
+[2026-12-15 16:43:50] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:43:52] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164352_after_open_group.png
+[2026-12-15 16:43:52] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:43:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164355_wechat_activated.png
+[2026-12-15 16:43:55] 已激活微信窗口: Weixin
+[2026-12-15 16:43:57] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:44:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164401_after_clipboard_paste.png
+[2026-12-15 16:44:01] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164341.png
+[2026-12-15 16:44:01] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 16:44:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164401_dry_run_ready.png
+[2026-12-15 16:44:15] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png, send=True
+[2026-12-15 16:44:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164415_start.png
+[2026-12-15 16:44:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164417_wechat_activated.png
+[2026-12-15 16:44:18] 已激活微信窗口: Weixin
+[2026-12-15 16:44:19] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:44:22] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164421_after_search.png
+[2026-12-15 16:44:22] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:44:25] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164425_after_open_group.png
+[2026-12-15 16:44:25] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:44:27] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164427_wechat_activated.png
+[2026-12-15 16:44:27] 已激活微信窗口: Weixin
+[2026-12-15 16:44:29] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:44:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164433_after_clipboard_paste.png
+[2026-12-15 16:44:33] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164414.png
+[2026-12-15 16:44:33] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:44:37] 点击Send 按钮: x=1295, y=815, window=(401,140,1519,949)
+[2026-12-15 16:44:40] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164440_after_send.png
+[2026-12-15 16:44:40] 已点击发送。
+[2026-12-15 16:44:40] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:44:54] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png, send=True
+[2026-12-15 16:44:54] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164454_start.png
+[2026-12-15 16:44:57] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164457_wechat_activated.png
+[2026-12-15 16:44:57] 已激活微信窗口: Weixin
+[2026-12-15 16:44:58] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:45:01] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164501_after_search.png
+[2026-12-15 16:45:02] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:45:04] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164504_after_open_group.png
+[2026-12-15 16:45:04] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:45:07] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164507_wechat_activated.png
+[2026-12-15 16:45:07] 已激活微信窗口: Weixin
+[2026-12-15 16:45:09] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:45:13] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164513_after_clipboard_paste.png
+[2026-12-15 16:45:13] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_164453.png
+[2026-12-15 16:45:13] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:45:17] 点击Send 按钮: x=1295, y=815, window=(401,140,1519,949)
+[2026-12-15 16:45:20] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_164519_after_send.png
+[2026-12-15 16:45:20] 已点击发送。
+[2026-12-15 16:45:20] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:54:40] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png, send=True
+[2026-12-15 16:54:40] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165440_start.png
+[2026-12-15 16:54:42] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165442_wechat_activated.png
+[2026-12-15 16:54:43] 已激活微信窗口: Weixin
+[2026-12-15 16:54:44] 点击搜索图标: x=872, y=307, window=(783,272,1133,747)
+[2026-12-15 16:54:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165447_after_search.png
+[2026-12-15 16:54:48] 点击第一个群搜索结果: x=909, y=366, window=(783,272,1133,747)
+[2026-12-15 16:54:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165450_after_open_group.png
+[2026-12-15 16:54:50] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:54:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165452_wechat_activated.png
+[2026-12-15 16:54:53] 已激活微信窗口: Weixin
+[2026-12-15 16:54:55] 点击聊天输入框: x=940, y=652, window=(783,272,1133,747)
+[2026-12-15 16:54:59] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165459_after_clipboard_paste.png
+[2026-12-15 16:54:59] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165439.png
+[2026-12-15 16:54:59] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:55:05] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165504_wechat_activated.png
+[2026-12-15 16:55:06] 已激活微信窗口: Weixin
+[2026-12-15 16:55:08] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:55:08] 发送前前台窗口: hwnd=789334, title='Weixin'
+[2026-12-15 16:55:11] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165511_after_send_enter.png
+[2026-12-15 16:55:11] 已按 Enter 尝试发送，请查看截图和微信群确认。
+[2026-12-15 16:55:11] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 16:55:17] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png, send=True
+[2026-12-15 16:55:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165517_start.png
+[2026-12-15 16:55:20] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165520_wechat_activated.png
+[2026-12-15 16:55:20] 已激活微信窗口: Weixin
+[2026-12-15 16:55:21] 点击搜索图标: x=686, y=200, window=(401,140,1519,949)
+[2026-12-15 16:55:24] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165524_after_search.png
+[2026-12-15 16:55:25] 点击第一个群搜索结果: x=803, y=300, window=(401,140,1519,949)
+[2026-12-15 16:55:28] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165528_after_open_group.png
+[2026-12-15 16:55:28] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 16:55:30] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165530_wechat_activated.png
+[2026-12-15 16:55:31] 已激活微信窗口: Weixin
+[2026-12-15 16:55:32] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:55:36] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165536_after_clipboard_paste.png
+[2026-12-15 16:55:36] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_165516.png
+[2026-12-15 16:55:36] 3 秒后真实发送；如要取消请立即关闭脚本或按 Ctrl+C。
+[2026-12-15 16:55:42] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165542_wechat_activated.png
+[2026-12-15 16:55:42] 已激活微信窗口: Weixin
+[2026-12-15 16:55:45] 点击聊天输入框: x=904, y=787, window=(401,140,1519,949)
+[2026-12-15 16:55:45] 发送前前台窗口: hwnd=789334, title='Weixin'
+[2026-12-15 16:55:47] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_165547_after_send_enter.png
+[2026-12-15 16:55:47] 已按 Enter 尝试发送，请查看截图和微信群确认。
+[2026-12-15 16:55:47] 发送流程完成，请查看截图和微信会话确认。
+[2026-12-15 20:37:20] 开始微信发送流程: group=每日读经测试群, image=output\bible_20261215_165516.png, send=False, debug_mouse=True, step_through=False
+[2026-12-15 20:37:20] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203720_start.png
+[2026-12-15 20:37:23] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_203722_wechat_activated.png
+[2026-12-15 20:37:23] 已激活微信窗口: 微信自动化调试
+[2026-12-15 20:37:23] [DEBUG] 步骤 01：搜索目标群 | 目标群名：每日读经测试群 | 准备点击微信搜索图标
+[2026-12-15 20:37:24] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203723_step_01_搜索目标群.png
+[2026-12-15 20:37:25] [DEBUG] 绘制目标点标记失败: name 'Image' is not defined
+[2026-12-15 20:37:25] [DEBUG] 步骤 02：点击 搜索图标 | 鼠标已移动到目标位置，准备点击 | x=748, y=18
+[2026-12-15 20:37:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203725_step_02_点击_搜索图标.png
+[2026-12-15 20:37:27] 点击搜索图标: x=748, y=18, window=(528,12,1392,104)
+[2026-12-15 20:37:28] [DEBUG] 步骤 03：粘贴群名到搜索框 | 剪贴板内容：每日读经测试群 | 准备执行 Ctrl+V
+[2026-12-15 20:37:29] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203728_step_03_粘贴群名到搜索框.png
+[2026-12-15 20:37:31] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203730_after_search.png
+[2026-12-15 20:37:31] [DEBUG] 步骤 04：检查搜索结果 | 请确认搜索框中是目标群名，且结果列表已出现 | 截图：after_search
+[2026-12-15 20:37:31] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203731_step_04_检查搜索结果.png
+[2026-12-15 20:37:31] [DEBUG] 步骤 05：点击第一个搜索结果 | 如果第一个结果不是目标群，不要继续发送 | 准备点击搜索结果
+[2026-12-15 20:37:31] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203731_step_05_点击第一个搜索结果.png
+[2026-12-15 20:37:33] [DEBUG] 绘制目标点标记失败: name 'Image' is not defined
+[2026-12-15 20:37:33] [DEBUG] 步骤 06：点击 第一个群搜索结果 | 鼠标已移动到目标位置，准备点击 | x=839, y=30
+[2026-12-15 20:37:33] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203733_step_06_点击_第一个群搜索结果.png
+[2026-12-15 20:37:35] 点击第一个群搜索结果: x=839, y=30, window=(528,12,1392,104)
+[2026-12-15 20:37:37] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203737_after_open_group.png
+[2026-12-15 20:37:37] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 20:37:37] [DEBUG] 步骤 07：群聊打开动作完成 | 请人工确认当前聊天窗口标题是否为目标群 | group=每日读经测试群
+[2026-12-15 20:37:38] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203738_step_07_群聊打开动作完成.png
+[2026-12-15 20:37:41] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_203740_wechat_activated.png
+[2026-12-15 20:37:41] 已激活微信窗口: 微信自动化调试
+[2026-12-15 20:37:41] [DEBUG] 步骤 08：准备粘贴图片 | 先激活微信并聚焦聊天输入框 | bible_20261215_165516.png
+[2026-12-15 20:37:41] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203741_step_08_准备粘贴图片.png
+[2026-12-15 20:37:43] [DEBUG] 绘制目标点标记失败: name 'Image' is not defined
+[2026-12-15 20:37:43] [DEBUG] 步骤 09：点击 聊天输入框 | 鼠标已移动到目标位置，准备点击 | x=916, y=85
+[2026-12-15 20:37:44] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203743_step_09_点击_聊天输入框.png
+[2026-12-15 20:37:45] 点击聊天输入框: x=916, y=85, window=(528,12,1392,104)
+[2026-12-15 20:37:46] [DEBUG] 步骤 10：图片已进入剪贴板 | 准备在微信输入框执行 Ctrl+V | output\bible_20261215_165516.png
+[2026-12-15 20:37:46] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203746_step_10_图片已进入剪贴板.png
+[2026-12-15 20:37:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203749_after_clipboard_paste.png
+[2026-12-15 20:37:50] 已通过剪贴板粘贴图片到输入框: output\bible_20261215_165516.png
+[2026-12-15 20:37:50] [DEBUG] 步骤 11：图片粘贴完成 | 请确认图片预览出现在正确群聊输入框中 | bible_20261215_165516.png
+[2026-12-15 20:37:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_203750_step_11_图片粘贴完成.png
+[2026-12-15 20:37:50] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 20:37:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_203750_dry_run_ready.png
+[2026-12-15 20:40:51] 开始微信发送流程: group=每日读经测试群, image=output\bible_20261215_165516.png, send=False, debug_mouse=True, step_through=False
+[2026-12-15 20:40:52] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_204051_start.png
+[2026-12-15 20:40:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_204054_wechat_activated.png
+[2026-12-15 20:40:55] 已激活微信窗口: 微信自动化调试
+[2026-12-15 20:40:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_204055_wechat_window_invalid.png
+[2026-12-15 20:40:56] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 1382, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 876, in search_group
+    validate_wechat_window(window, "搜索群")
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 808, in validate_wechat_window
+    raise RuntimeError(
+RuntimeError: 搜索群前选中的微信窗口尺寸异常: size=(864, 92), rect=(528,12,1392,104)。可能选中了隐藏/辅助窗口。候选窗口:
+hwnd=394178, title='微信自动化调试', class='TkTopLevel', rect=(528, 12, 1392, 104), size=(864, 92)
+
+[2026-12-15 20:40:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_204056_error.png
+[2026-12-15 20:43:17] 开始微信发送流程: group=每日读经测试群, image=output\bible_20261215_165516.png, send=False, debug_mouse=True, step_through=False
+[2026-12-15 20:43:18] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_204317_start.png
+[2026-12-15 20:43:19] 启动微信: D:\Weixin\Weixin.exe
+[2026-12-15 20:43:25] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 1398, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 891, in search_group
+    window = activate_wechat()
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 667, in activate_wechat
+    raise RuntimeError("未找到电脑版微信窗口，请先手动登录并打开微信。")
+RuntimeError: 未找到电脑版微信窗口，请先手动登录并打开微信。
+
+[2026-12-15 20:43:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_204325_error.png
+[2026-12-15 21:08:46] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210844.png, send=False, debug_mouse=False, step_through=False
+[2026-12-15 21:08:46] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210846_start.png
+[2026-12-15 21:08:47] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:08:49] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210849_wechat_activated.png
+[2026-12-15 21:08:49] 已激活微信窗口: Weixin
+[2026-12-15 21:08:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210849_wechat_window_invalid.png
+[2026-12-15 21:08:50] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 1505, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 999, in search_group
+    validate_wechat_window(window, "搜索群")
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 931, in validate_wechat_window
+    raise RuntimeError(
+RuntimeError: 搜索群前选中的微信窗口尺寸异常: size=(350, 475), rect=(783,272,1133,747)。可能选中了隐藏/辅助窗口。候选窗口:
+hwnd=264304, title='Weixin', class='mmui::LoginWindow', rect=(783, 272, 1133, 747), size=(350, 475)
+
+[2026-12-15 21:08:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210850_error.png
+[2026-12-15 21:09:14] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png, send=False, debug_mouse=False, step_through=False
+[2026-12-15 21:09:14] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210914_start.png
+[2026-12-15 21:09:15] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:09:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210917_wechat_activated.png
+[2026-12-15 21:09:18] 已激活微信窗口: Weixin
+[2026-12-15 21:09:19] 点击搜索图标: x=647, y=213, window=(362,153,1480,962)
+[2026-12-15 21:09:22] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_210921_after_search.png
+[2026-12-15 21:09:23] 点击第一个群搜索结果: x=764, y=313, window=(362,153,1480,962)
+[2026-12-15 21:09:26] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_210925_after_open_group.png
+[2026-12-15 21:09:26] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 21:09:26] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:09:28] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210928_wechat_activated.png
+[2026-12-15 21:09:29] 已激活微信窗口: Weixin
+[2026-12-15 21:09:30] 点击聊天输入框: x=865, y=800, window=(362,153,1480,962)
+[2026-12-15 21:09:34] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_210934_after_clipboard_paste.png
+[2026-12-15 21:09:34] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_210913.png
+[2026-12-15 21:09:34] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 21:09:35] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_210934_dry_run_ready.png
+[2026-12-15 21:10:53] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png, send=False, debug_mouse=False, step_through=False
+[2026-12-15 21:10:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211053_start.png
+[2026-12-15 21:10:54] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:10:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211056_wechat_activated.png
+[2026-12-15 21:10:56] 已激活微信窗口: Weixin
+[2026-12-15 21:10:57] 点击搜索图标: x=647, y=213, window=(362,153,1480,962)
+[2026-12-15 21:11:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211100_after_search.png
+[2026-12-15 21:11:01] 点击第一个群搜索结果: x=764, y=313, window=(362,153,1480,962)
+[2026-12-15 21:11:04] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211103_after_open_group.png
+[2026-12-15 21:11:04] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 21:11:04] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:11:06] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211106_wechat_activated.png
+[2026-12-15 21:11:08] 已激活微信窗口: Weixin
+[2026-12-15 21:11:11] 点击聊天输入框: x=865, y=800, window=(362,153,1480,962)
+[2026-12-15 21:11:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211115_after_clipboard_paste.png
+[2026-12-15 21:11:15] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211051.png
+[2026-12-15 21:11:15] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 21:11:15] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211115_dry_run_ready.png
+[2026-12-15 21:16:14] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211612.png, send=False, debug_mouse=True, step_through=False
+[2026-12-15 21:16:14] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211614_start.png
+[2026-12-15 21:16:14] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:16:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211616_wechat_activated.png
+[2026-12-15 21:16:17] 已激活微信窗口: Weixin
+[2026-12-15 21:16:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211617_wechat_window_invalid.png
+[2026-12-15 21:16:17] 微信发送失败:
+Traceback (most recent call last):
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 1505, in main
+    search_group(args.group)
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 999, in search_group
+    validate_wechat_window(window, "搜索群")
+  File "C:\Users\zws\Doubao\projects\daily-bible-image\wechat_sender.py", line 931, in validate_wechat_window
+    raise RuntimeError(
+RuntimeError: 搜索群前选中的微信窗口尺寸异常: size=(350, 475), rect=(783,272,1133,747)。可能选中了隐藏/辅助窗口。候选窗口:
+hwnd=1707506, title='Weixin', class='mmui::LoginWindow', rect=(783, 272, 1133, 747), size=(350, 475)
+
+[2026-12-15 21:16:17] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211617_error.png
+[2026-12-15 21:16:45] 开始微信发送流程: group=每日读经测试群, image=C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png, send=False, debug_mouse=True, step_through=False
+[2026-12-15 21:16:45] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211645_start.png
+[2026-12-15 21:16:46] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:16:48] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211648_wechat_activated.png
+[2026-12-15 21:16:48] 已激活微信窗口: Weixin
+[2026-12-15 21:16:48] [DEBUG] 步骤 01：搜索目标群 | 目标群名：每日读经测试群 | 准备点击微信搜索图标
+[2026-12-15 21:16:48] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211648_step_01_搜索目标群.png
+[2026-12-15 21:16:50] [DEBUG] 目标点标记截图: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211649_mark_690_200.png
+[2026-12-15 21:16:50] [DEBUG] 步骤 02：点击 搜索图标 | 鼠标已移动到目标位置，准备点击 | x=690, y=200
+[2026-12-15 21:16:50] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211650_step_02_点击_搜索图标.png
+[2026-12-15 21:16:51] 点击搜索图标: x=690, y=200, window=(410,140,1510,940)
+[2026-12-15 21:16:52] [DEBUG] 步骤 03：粘贴群名到搜索框 | 剪贴板内容：每日读经测试群 | 准备执行 Ctrl+V
+[2026-12-15 21:16:53] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211652_step_03_粘贴群名到搜索框.png
+[2026-12-15 21:16:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211654_after_search.png
+[2026-12-15 21:16:55] [DEBUG] 步骤 04：检查搜索结果 | 请确认搜索框中是目标群名，且结果列表已出现 | 截图：after_search
+[2026-12-15 21:16:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211655_step_04_检查搜索结果.png
+[2026-12-15 21:16:55] [DEBUG] 步骤 05：点击第一个搜索结果 | 如果第一个结果不是目标群，不要继续发送 | 准备点击搜索结果
+[2026-12-15 21:16:55] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211655_step_05_点击第一个搜索结果.png
+[2026-12-15 21:16:56] [DEBUG] 目标点标记截图: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211656_mark_806_298.png
+[2026-12-15 21:16:56] [DEBUG] 步骤 06：点击 第一个群搜索结果 | 鼠标已移动到目标位置，准备点击 | x=806, y=298
+[2026-12-15 21:16:56] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211656_step_06_点击_第一个群搜索结果.png
+[2026-12-15 21:16:58] 点击第一个群搜索结果: x=806, y=298, window=(410,140,1510,940)
+[2026-12-15 21:17:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211700_after_open_group.png
+[2026-12-15 21:17:00] 已尝试打开群聊: 每日读经测试群
+[2026-12-15 21:17:00] [DEBUG] 步骤 07：群聊打开动作完成 | 请人工确认当前聊天窗口标题是否为目标群 | group=每日读经测试群
+[2026-12-15 21:17:00] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211700_step_07_群聊打开动作完成.png
+[2026-12-15 21:17:01] 复用 UIA 已识别的微信窗口，不重新启动微信。
+[2026-12-15 21:17:03] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211703_wechat_activated.png
+[2026-12-15 21:17:03] 已激活微信窗口: Weixin
+[2026-12-15 21:17:03] [DEBUG] 步骤 08：准备粘贴图片 | 先激活微信并聚焦聊天输入框 | bible_20261215_211644.png
+[2026-12-15 21:17:03] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211703_step_08_准备粘贴图片.png
+[2026-12-15 21:17:04] 已通过 UIA 聚焦聊天输入框: EditControl
+[2026-12-15 21:17:04] [DEBUG] 步骤 09：图片已进入剪贴板 | 准备在微信输入框执行 Ctrl+V | C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png
+[2026-12-15 21:17:04] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211704_step_09_图片已进入剪贴板.png
+[2026-12-15 21:17:08] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211707_after_clipboard_paste.png
+[2026-12-15 21:17:08] 已通过剪贴板粘贴图片到输入框: C:\Users\zws\Doubao\projects\daily-bible-image\output\bible_20261215_211644.png
+[2026-12-15 21:17:08] [DEBUG] 步骤 10：图片粘贴完成 | 请确认图片预览出现在正确群聊输入框中 | bible_20261215_211644.png
+[2026-12-15 21:17:08] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\debug\20261215_211708_step_10_图片粘贴完成.png
+[2026-12-15 21:17:08] dry-run 完成：图片已放入输入框，未点击发送。请人工确认群名和图片。
+[2026-12-15 21:17:08] 截图已保存: C:\Users\zws\Doubao\projects\daily-bible-image\screenshots\20261215_211708_dry_run_ready.png

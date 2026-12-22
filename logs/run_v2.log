@@ -1,0 +1,88 @@
+[2026-12-22 14:56:42] 执行图片生成命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\daily_bible.py
+[2026-12-22 14:56:47]   [generator] [2026-12-22 14:56:44] 未指定 --date，默认生成明天内容: 2026年12月23日
+[2026-12-22 14:56:47]   [generator] [2026-12-22 14:56:46] 找到目标日期链接: date=2026年12月23日 pid=1258 text= 12月23日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1258
+[2026-12-22 14:56:47]   [generator] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-22 14:56:47]   [generator] [2026-12-22 14:56:47] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145646.png
+[2026-12-22 14:56:47]   [generator] [2026-12-22 14:56:47] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145646.txt
+[2026-12-22 14:56:47]   [generator] [2026-12-22 14:56:47] LINES=11 CHARS=1893
+[2026-12-22 14:56:47]   [generator] C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145646.png
+[2026-12-22 14:56:47] 图片生成脚本退出码: 0
+[2026-12-22 14:56:47] 本次生成图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145646.png
+[2026-12-22 14:56:47] 当前为不发送模式，图片已准备好: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145646.png
+[2026-12-22 14:56:47] 未调用企业微信发送接口；确认无误后可加 --send 真实发送。
+[2026-12-22 14:57:33] 执行图片生成命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\daily_bible.py
+[2026-12-22 14:57:36]   [generator] [2026-12-22 14:57:33] 未指定 --date，默认生成明天内容: 2026年12月23日
+[2026-12-22 14:57:36]   [generator] [2026-12-22 14:57:34] 找到目标日期链接: date=2026年12月23日 pid=1258 text= 12月23日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1258
+[2026-12-22 14:57:36]   [generator] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-22 14:57:36]   [generator] [2026-12-22 14:57:36] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145735.png
+[2026-12-22 14:57:36]   [generator] [2026-12-22 14:57:36] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145735.txt
+[2026-12-22 14:57:36]   [generator] [2026-12-22 14:57:36] LINES=11 CHARS=1893
+[2026-12-22 14:57:36]   [generator] C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145735.png
+[2026-12-22 14:57:36] 图片生成脚本退出码: 0
+[2026-12-22 14:57:36] 本次生成图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145735.png
+[2026-12-22 14:57:36] 执行发送命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\wecom_sender.py --image C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_145735.png
+[2026-12-22 14:57:36]   [sender] 未配置 WECOM_WEBHOOK_URL。请复制 .env.example 为 .env 并填写群机器人地址。
+[2026-12-22 14:57:36] 发送脚本退出码: 2
+[2026-12-22 15:03:19] 执行图片生成命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\daily_bible.py
+[2026-12-22 15:03:26]   [generator] [2026-12-22 15:03:20] 未指定 --date，默认生成明天内容: 2026年12月23日
+[2026-12-22 15:03:26]   [generator] [2026-12-22 15:03:24] 找到目标日期链接: date=2026年12月23日 pid=1258 text= 12月23日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1258
+[2026-12-22 15:03:26]   [generator] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-22 15:03:26]   [generator] [2026-12-22 15:03:26] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_150326.png
+[2026-12-22 15:03:26]   [generator] [2026-12-22 15:03:26] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_150326.txt
+[2026-12-22 15:03:26]   [generator] [2026-12-22 15:03:26] LINES=11 CHARS=1893
+[2026-12-22 15:03:26]   [generator] C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_150326.png
+[2026-12-22 15:03:26] 图片生成脚本退出码: 0
+[2026-12-22 15:03:26] 本次生成图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_150326.png
+[2026-12-22 15:03:26] 执行发送命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\wecom_sender.py --image C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_150326.png
+[2026-12-22 15:03:42]   [sender] 发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_150326.png
+[2026-12-22 15:03:42]   [sender] 发送失败: 图片发送失败: {'errcode': 40009, 'errmsg': 'invalid image size, hint: [1797919421155543995197025], from ip: 14.155.225.192, more info at https://open.work.weixin.qq.com/devtool/query?e=40009'}
+[2026-12-22 15:03:42] 发送脚本退出码: 1
+[2026-12-22 15:20:38] 执行图片生成命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\daily_bible.py
+[2026-12-22 15:20:39]   [generator] [2026-12-22 15:20:38] 未指定 --date，默认生成明天内容: 2026年12月23日
+[2026-12-22 15:20:39]   [generator] [2026-12-22 15:20:39] 找到目标日期链接: date=2026年12月23日 pid=1258 text= 12月23日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1258
+[2026-12-22 15:20:39]   [generator] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-22 15:20:39]   [generator] [2026-12-22 15:20:39] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_152039.png
+[2026-12-22 15:20:39]   [generator] [2026-12-22 15:20:39] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_152039.txt
+[2026-12-22 15:20:39]   [generator] [2026-12-22 15:20:39] LINES=11 CHARS=1893
+[2026-12-22 15:20:39]   [generator] C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_152039.png
+[2026-12-22 15:20:39] 图片生成脚本退出码: 0
+[2026-12-22 15:20:39] 本次生成图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_152039.png
+[2026-12-22 15:20:39] 执行发送命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\wecom_sender.py --image C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_152039.png
+[2026-12-22 15:20:56]   [sender] 发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_152039.png
+[2026-12-22 15:20:56]   [sender] 检查图片: bible_20261222_152039.png, 原始大小=2461643 bytes
+[2026-12-22 15:20:56]   [sender] 图片尺寸: 1080x13114，开始压缩
+[2026-12-22 15:20:56]   [sender] 图片已压缩: 2461643 -> 2022808 bytes, size=1080x13114, quality=78
+[2026-12-22 15:20:56]   [sender] 图片发送成功（JPEG q78 1080x13114）。
+[2026-12-22 15:20:56]   [sender] 图片发送成功。
+[2026-12-22 15:20:56] 发送脚本退出码: 0
+[2026-12-22 17:31:22] 执行图片生成命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\daily_bible.py
+[2026-12-22 17:31:27]   [generator] [2026-12-22 17:31:23] 未指定 --date，默认生成明天内容: 2026年12月23日
+[2026-12-22 17:31:27]   [generator] [2026-12-22 17:31:23] 找到目标日期链接: date=2026年12月23日 pid=1258 text= 12月23日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1258
+[2026-12-22 17:31:27]   [generator] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-22 17:31:27]   [generator] [2026-12-22 17:31:27] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173127.png
+[2026-12-22 17:31:27]   [generator] [2026-12-22 17:31:27] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173127.txt
+[2026-12-22 17:31:27]   [generator] [2026-12-22 17:31:27] LINES=11 CHARS=1893
+[2026-12-22 17:31:27]   [generator] C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173127.png
+[2026-12-22 17:31:27] 图片生成脚本退出码: 0
+[2026-12-22 17:31:27] 本次生成图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173127.png
+[2026-12-22 17:31:27] 当前为不发送模式，图片已准备好: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173127.png
+[2026-12-22 17:31:27] 未调用企业微信发送接口；确认无误后可加 --send 真实发送。
+[2026-12-22 17:31:35] 执行图片生成命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\daily_bible.py
+[2026-12-22 17:31:37]   [generator] [2026-12-22 17:31:35] 未指定 --date，默认生成明天内容: 2026年12月23日
+[2026-12-22 17:31:37]   [generator] [2026-12-22 17:31:36] 找到目标日期链接: date=2026年12月23日 pid=1258 text= 12月23日 查看详情  url=http://caipu360.vip/profile.aspx?pid=1258
+[2026-12-22 17:31:37]   [generator] LAYOUT body_size=61 content_w=968 target_w=929.3 sample_w=915.0
+[2026-12-22 17:31:37]   [generator] [2026-12-22 17:31:37] 图片已生成: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173136.png
+[2026-12-22 17:31:37]   [generator] [2026-12-22 17:31:37] 文本已保存: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173136.txt
+[2026-12-22 17:31:37]   [generator] [2026-12-22 17:31:37] LINES=11 CHARS=1893
+[2026-12-22 17:31:37]   [generator] C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173136.png
+[2026-12-22 17:31:37] 图片生成脚本退出码: 0
+[2026-12-22 17:31:37] 本次生成图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173136.png
+[2026-12-22 17:31:37] 本次发送通道: webhook
+[2026-12-22 17:31:37] 执行发送命令: C:\Users\zws\AppData\Local\Programs\Python\Python311-32\python.exe C:\Users\zws\Doubao\projects\daily-bible-image\v2\wecom_sender.py --image C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173136.png
+[2026-12-22 17:31:54]   [sender] 发送图片: C:\Users\zws\Doubao\projects\daily-bible-image\v2\output\bible_20261222_173136.png
+[2026-12-22 17:31:54]   [sender] 检查图片: bible_20261222_173136.png, 原始大小=2461643 bytes
+[2026-12-22 17:31:54]   [sender] 图片尺寸: 1080x13114，开始压缩
+[2026-12-22 17:31:54]   [sender] 图片已压缩: 2461643 -> 2022808 bytes, size=1080x13114, quality=78
+[2026-12-22 17:31:54]   [sender] 图片发送成功（JPEG q78 1080x13114）。
+[2026-12-22 17:31:54]   [sender] 图片发送成功。
+[2026-12-22 17:31:54] webhook 发送脚本退出码: 0
