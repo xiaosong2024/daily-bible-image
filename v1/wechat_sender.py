@@ -192,6 +192,29 @@ class DebugOverlay:
         # 先刷新一次，避免窗口创建后不显示
         self.root.update_idletasks()
         self.root.update()
+        self._enable_click_through()
+
+    def _enable_click_through(self):
+        """让浮层鼠标/键盘事件穿透到下层窗口，避免挡住微信操作。"""
+        if os.name != "nt":
+            return
+        try:
+            import ctypes
+
+            user32 = ctypes.windll.user32
+            hwnd = user32.GetParent(self.root.winfo_id()) or self.root.winfo_id()
+            GWL_EXSTYLE = -20
+            WS_EX_LAYERED = 0x00080000
+            WS_EX_TRANSPARENT = 0x00000020
+            WS_EX_NOACTIVATE = 0x08000000
+            style = user32.GetWindowLongW(hwnd, GWL_EXSTYLE)
+            user32.SetWindowLongW(
+                hwnd,
+                GWL_EXSTYLE,
+                style | WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_NOACTIVATE,
+            )
+        except Exception as exc:
+            log(f"调试浮层点击穿透设置失败: {exc}")
 
     def update(self, title, detail="", coord=""):
         """更新浮层文字并立即刷新界面。"""
@@ -570,6 +593,17 @@ def force_foreground(hwnd):
     user32 = ctypes.windll.user32
     kernel32 = ctypes.windll.kernel32
 
+    # 调试浮层是置顶窗口；激活微信前临时取消置顶，避免它干扰前台切换。
+    overlay = DEBUG_STATE.get("overlay")
+    overlay_hwnd = None
+    if overlay is not None:
+        try:
+            overlay_hwnd = overlay.root.winfo_id()
+            overlay.root.attributes("-topmost", False)
+            overlay.root.update_idletasks()
+        except Exception:
+            overlay_hwnd = None
+
     # 9 对应 SW_RESTORE：恢复最小化或最大化的窗口
     user32.ShowWindow(hwnd, 9)
     time.sleep(0.3)
@@ -615,6 +649,14 @@ def force_foreground(hwnd):
         pass
 
     time.sleep(0.8)
+
+    # 微信已经前置后，再恢复提示浮层置顶；浮层仍保持点击穿透，不拦截鼠标。
+    if overlay is not None:
+        try:
+            overlay.root.attributes("-topmost", True)
+            overlay.root.update_idletasks()
+        except Exception:
+            pass
 
 
 def find_wechat_hwnd_from_process():
