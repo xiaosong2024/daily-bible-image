@@ -6,3 +6,6 @@ output/
 *.log
 .venv/
 venv/
+
+# V1 GUI 调试截图（v2 分支不使用）
+screenshots/
