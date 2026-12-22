@@ -1,14 +1,32 @@
+# -*- coding: utf-8 -*-
+"""
+V2 独立的每日读经图片生成模块。
+
+本文件从 V1 的图片生成逻辑复制而来，但所有输出目录、日志目录都由 V2 自己管理：
+- 图片输出：output/
+- 文本输出：output/
+- 日志输出：logs/daily_bible.log
+
+V2 不导入、不调用 v1 分支中的任何文件。
+"""
+
 from bs4 import BeautifulSoup
 from PIL import Image, ImageDraw, ImageFont
 import requests, re, os, datetime, sys, traceback
 
+# 读经内容网站首页。
 BASE = 'http://caipu360.vip/'
+
+# 当前文件位于 v2 分支根目录，因此 ROOT 就是 V2 自己的目录。
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'output')
 LOG = os.path.join(ROOT, 'logs')
+
+# 确保 V2 的输出和日志目录存在。
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(LOG, exist_ok=True)
 
+# 模拟浏览器请求头，减少被网站拦截的概率。
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
     'Accept-Language': 'zh-CN,zh;q=0.9'
@@ -16,6 +34,7 @@ HEADERS = {
 
 
 def log(msg):
+    """打印日志，并追加写入 logs/daily_bible.log。"""
     line = f"[{datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
     print(line, flush=True)
     with open(os.path.join(LOG, 'daily_bible.log'), 'a', encoding='utf-8') as f:
@@ -23,6 +42,7 @@ def log(msg):
 
 
 def fetch(url, timeout=25):
+    """请求网页并自动识别编码，返回 HTML 文本。"""
     r = requests.get(url, headers=HEADERS, timeout=timeout)
     r.raise_for_status()
     r.encoding = r.apparent_encoding or 'utf-8'
@@ -30,11 +50,19 @@ def fetch(url, timeout=25):
 
 
 def find_today_pid(today=None):
+    """
+    根据日期在读经网站首页或当月列表页查找详情链接。
+
+    返回：(pid, 链接文本, 完整或相对 URL)
+    """
     today = today or datetime.date.today()
     target = f"{today.month}月{today.day}日"
+
+    # 先从首页查找。
     html = fetch(BASE)
     soup = BeautifulSoup(html, 'lxml')
     candidates = []
+
     for a in soup.find_all('a', href=True):
         text = re.sub(r'\s+', ' ', a.get_text(' ', strip=True))
         href = a['href']
@@ -42,6 +70,7 @@ def find_today_pid(today=None):
             m = re.search(r'pid=(\d+)', href)
             if m:
                 candidates.append((m.group(1), text, href))
+
     if candidates:
         return candidates[0][0], candidates[0][1], candidates[0][2]
 
@@ -58,15 +87,20 @@ def find_today_pid(today=None):
                 m = re.search(r'pid=(\d+)', href)
                 if m:
                     return m.group(1), text, href
+
     raise RuntimeError(f'未在首页或当月列表找到 {target} 的详情链接')
 
 
 def clean_text(soup):
+    """从详情页 HTML 中提取并清洗正文段落。"""
     candidates = []
+
+    # 优先匹配正文容器。
     candidates.extend(soup.find_all('div', id=re.compile(r'^content_box-')))
     candidates.extend(soup.find_all('div', class_=re.compile(r'e_box|d_gridCell|p_gridCell|p_proBox|p_proContainer', re.I)))
     candidates.extend(soup.find_all('div', class_='p_products'))
 
+    # 选择文本最长的候选容器，避免误选导航或侧边栏。
     best = None
     best_len = 0
     for box in candidates:
@@ -78,8 +112,11 @@ def clean_text(soup):
         if score > best_len:
             best = clone
             best_len = score
+
     if best is None:
         best = soup
+
+    # 删除正文中的链接、脚本和样式标签。
     for bad in best.find_all(['a', 'script', 'style']):
         bad.decompose()
 
@@ -126,6 +163,7 @@ def clean_text(soup):
 
 
 def wrap_by_chars(text, chars_per_line=15):
+    """按指定字符数换行，用于图片排版。"""
     out = []
     for para in text.split('\n'):
         para = para.strip()
@@ -138,14 +176,18 @@ def wrap_by_chars(text, chars_per_line=15):
 
 
 def make_image(title, lines, url, date_str):
+    """使用 Pillow 生成 1080 宽的读经长图。"""
     W = 1080
     margin = 56
     content_w = W - margin * 2
+
+    # Windows 微软雅黑字体路径；后续若部署到 Linux，需要改成系统可用中文字体。
     font_path = r'C:\Windows\Fonts\msyh.ttc'
     title_font = ImageFont.truetype(font_path, 46)
     date_font = ImageFont.truetype(font_path, 28)
     small_font = ImageFont.truetype(font_path, 24)
 
+    # 先把段落和每行文本展开成图片绘制行。
     wrapped = []
     for index, line in enumerate(lines):
         if index > 0:
@@ -163,6 +205,7 @@ def make_image(title, lines, url, date_str):
         if draw.textlength(sample, font=candidate) <= target_w:
             break
         body_size -= 1
+
     body_font = ImageFont.truetype(font_path, body_size)
     measure_img = Image.new('RGB', (10, 10))
     measure_draw = ImageDraw.Draw(measure_img)
@@ -174,62 +217,86 @@ def make_image(title, lines, url, date_str):
     title_h = 70
     date_h = 42
     footer_h = 70
+
+    # 计算图片总高度。
     content_height = 0
     for line in wrapped:
         content_height += paragraph_gap if line == '' else line_h
 
     H = margin * 2 + title_h + date_h + content_height + footer_h
+
+    # 创建米白色背景图片并开始绘制。
     img = Image.new('RGB', (W, H), '#fbfaf6')
     d = ImageDraw.Draw(img)
     y = margin
+
     d.text((margin, y), title, font=title_font, fill='#222222')
     y += title_h
     d.text((margin, y), date_str, font=date_font, fill='#777777')
     y += date_h + 18
     d.line((margin, y, W - margin, y), fill='#d8d2c4', width=2)
     y += 34
+
     for line in wrapped:
         if line == '':
             y += paragraph_gap
             continue
         d.text((margin, y), line, font=body_font, fill='#2b2b2b')
         y += line_h
+
     y += 28
     d.text((margin, y), url, font=small_font, fill='#999999')
     return img
 
 
 def save_outputs(lines, url, title, date_str):
+    """保存图片和同名文本到 V2 的 output 目录。"""
     stamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
     img_path = os.path.join(OUT, f'bible_{stamp}.png')
     txt_path = os.path.join(OUT, f'bible_{stamp}.txt')
+
     img = make_image(title, lines, url, date_str)
     img.save(img_path)
+
     with open(txt_path, 'w', encoding='utf-8') as f:
         f.write('URL: ' + url + '\nTITLE: ' + title + '\n\n' + '\n'.join(lines))
+
     return img_path, txt_path
 
 
 def parse_target_date():
+    """
+    解析命令行中的目标日期。
+
+    支持：
+    - --date 2026-12-22
+    - --date=2026-12-22
+
+    不传时默认生成明天的读经图片。
+    """
     args = sys.argv[1:]
     for i, arg in enumerate(args):
         if arg == '--date' and i + 1 < len(args):
             return datetime.datetime.strptime(args[i + 1], '%Y-%m-%d').date()
         if arg.startswith('--date='):
             return datetime.datetime.strptime(arg.split('=', 1)[1], '%Y-%m-%d').date()
+
     # 默认在当天晚上运行，生成第二天的读经图片。
     return datetime.date.today() + datetime.timedelta(days=1)
 
 
 def main():
+    """V2 图片生成主流程。"""
     target_date = parse_target_date()
     date_str = target_date.strftime('%Y年%m月%d日')
     title = '生命读经 · ' + date_str
+
     if not any(arg.startswith('--date') for arg in sys.argv[1:]):
         log(f'未指定 --date，默认生成明天内容: {date_str}')
+
+    # 支持直接传入 pid：python daily_bible.py 123456
     if len(sys.argv) > 1 and sys.argv[1].isdigit():
         pid = sys.argv[1]
-        link_text = ''
         url = BASE + 'profile.aspx?pid=' + pid
         log(f'使用指定 pid={pid}')
     else:
@@ -240,14 +307,21 @@ def main():
     html = fetch(url)
     soup = BeautifulSoup(html, 'lxml')
     lines = clean_text(soup)
+
+    # 如果正文第一行是日期标题，就去掉，避免和图片标题重复。
     if lines and re.fullmatch(r'\d{1,2}月\d{1,2}日', lines[0]):
         lines = lines[1:]
+
+    # 正文过短时大概率抓到了导航页或错误页面。
     if len(''.join(lines)) < 300:
         raise RuntimeError(f'正文过短，疑似抓到导航页：{len("".join(lines))} 字')
+
     img_path, txt_path = save_outputs(lines, url, title, date_str)
     log(f'图片已生成: {img_path}')
     log(f'文本已保存: {txt_path}')
     log(f'LINES={len(lines)} CHARS={sum(len(x) for x in lines)}')
+
+    # 最后打印图片绝对路径，方便 run_v2.py 解析。
     print(img_path)
     return img_path
 
