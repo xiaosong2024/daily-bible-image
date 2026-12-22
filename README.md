@@ -1,3 +1,5 @@
+> 两个分支的启动脚本统一命名为 `run_daily.py`；在 `v2` 分支中，它是企业微信推送版本入口。
+
 # V2：企业微信群机器人推送版
 
 目标：不操作微信 PC 窗口，不依赖鼠标键盘和 GUI 截图；由 V2 自己生成每日读经图片，再通过企业微信群机器人 Webhook 发送。
@@ -16,7 +18,7 @@ V2 已实现：
 - `wecom_sender.py`：通过企业微信群机器人发送文字消息和本地图片消息。
 - `app_message_sender.py`：通过企业微信自建应用消息发给指定企业成员。
 - `group_msg_sender.py`：通过客户联系企业群发创建任务，成员在企业微信手机端确认后发给客户单聊或客户群。
-- `run_v2.py`：V2 编排入口，支持生成图片、只生成不发送、群机器人发送、应用消息发送、企业群发，以及直接发送已有图片。
+- `run_daily.py`：V2 编排入口，支持生成图片、只生成不发送、群机器人发送、应用消息发送、企业群发，以及直接发送已有图片。
 - 配置从根目录 `.env` 读取，不把 Webhook、Secret 等敏感信息写进代码。
 - 图片和文本输出到 `output/`，日志写入 `logs/`。
 
@@ -31,7 +33,7 @@ V2 已实现：
 
 | 文件 | 作用 |
 |---|---|
-| `run_v2.py` | V2 总入口，负责编排图片生成和企业微信发送 |
+| `run_daily.py` | V2 总入口，负责编排图片生成和企业微信发送 |
 | `daily_bible.py` | V2 独立图片生成模块，负责抓取、清洗、排版和保存图片 |
 | `wecom_sender.py` | 企业微信群机器人文字/图片发送模块 |
 | `app_message_sender.py` | 企业微信自建应用消息模块，发给指定成员 |
@@ -62,7 +64,7 @@ python wecom_sender.py --text "V2 测试消息"
 6. 再测试直接发送已有图片：
 
 ```powershell
-python run_v2.py --image output\你的图片.png --text "今日读经图片"
+python run_daily.py --image output\你的图片.png --text "今日读经图片"
 ```
 
 ## 生成并发送
@@ -70,25 +72,25 @@ python run_v2.py --image output\你的图片.png --text "今日读经图片"
 ### 默认运行：自动生成图片，但不发送
 
 ```powershell
-python run_v2.py
+python run_daily.py
 ```
 
 指定日期生成：
 
 ```powershell
-python run_v2.py --date 2026-12-22
+python run_daily.py --date 2026-12-22
 ```
 
 ### 生成图片并发送到群机器人
 
 ```powershell
-python run_v2.py --send
+python run_daily.py --send
 ```
 
 指定日期并发送：
 
 ```powershell
-python run_v2.py --date 2026-12-22 --send
+python run_daily.py --date 2026-12-22 --send
 ```
 
 不传 `--date` 时，`daily_bible.py` 默认生成明天的读经图片。
@@ -107,13 +109,13 @@ WECOM_TOUSER=你的企业成员userid
 运行：
 
 ```powershell
-python run_v2.py --send --app
+python run_daily.py --send --app
 ```
 
 也可以直接发送已有图片：
 
 ```powershell
-python run_v2.py --image output\bible_xxx.png --text "今日读经图片" --send --app
+python run_daily.py --image output\bible_xxx.png --text "今日读经图片" --send --app
 ```
 
 应用消息会先发送到企业微信成员账号。若个人微信已关注「微信插件」并开启接收应用消息，可在个人微信的微信插件会话中查看提醒；图片是否能在微信插件中直接展示、保存或转发，需要以实际客户端表现为准。
@@ -141,19 +143,19 @@ WECOM_EXTERNAL_USERIDS=客户external_userid
 客户单聊群发：
 
 ```powershell
-python run_v2.py --send --group
+python run_daily.py --send --group
 ```
 
 客户群群发：
 
 ```powershell
-python run_v2.py --send --group --group-chat
+python run_daily.py --send --group --group-chat
 ```
 
 也可以直接发送已有图片：
 
 ```powershell
-python run_v2.py --image output\bible_xxx.png --text "今日读经图片" --send --group
+python run_daily.py --image output\bible_xxx.png --text "今日读经图片" --send --group
 ```
 
 先查看应用可见范围内的客户群：
@@ -167,13 +169,13 @@ python group_msg_sender.py --list-groups
 ### 直接发送已有图片
 
 ```powershell
-python run_v2.py --image output\bible_xxx.png --text "今日读经图片"
+python run_daily.py --image output\bible_xxx.png --text "今日读经图片"
 ```
 
 ### 只发送文字
 
 ```powershell
-python run_v2.py --text "V2 测试消息"
+python run_daily.py --text "V2 测试消息"
 ```
 
 ## 说明
