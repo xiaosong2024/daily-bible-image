@@ -7,7 +7,7 @@ V2 企业微信「客户联系 - 企业群发」发送模块。
 - 接口不会直接发给客户/客户群，而是通知成员在企业微信里确认后发送；
 - 支持客户单聊（single）和客户群（group）两种模式。
 
-配置文件：v2/.env
+配置文件：.env
     WECOM_CORPID=企业ID
     WECOM_CONTACT_SECRET=客户联系 Secret（优先）
     WECOM_CORPSECRET=自建应用 Secret（客户联系 Secret 未配置时兜底）
@@ -33,7 +33,7 @@ import urllib.request
 import uuid
 from pathlib import Path
 
-# 复用 V2 自己的图片压缩能力；仍然是 v2/ 内部复用，不导入 v1/。
+# 复用 V2 自己的图片压缩能力；仍然是 V2 分支内部复用，不导入 v1 分支。
 from wecom_sender import prepare_image_bytes
 
 ROOT = Path(__file__).resolve().parent
@@ -46,7 +46,7 @@ _token_cache = {"value": "", "expires_at": 0.0}
 
 
 def load_env():
-    """读取 v2/.env；已经存在的系统环境变量不会被覆盖。"""
+    """读取根目录 .env；已经存在的系统环境变量不会被覆盖。"""
     env_path = ROOT / ".env"
     if not env_path.exists():
         return
@@ -81,7 +81,7 @@ def get_config():
     }
 
     if not config["corpid"]:
-        raise ValueError("缺少 WECOM_CORPID，请在 v2/.env 中填写企业 ID。")
+        raise ValueError("缺少 WECOM_CORPID，请在根目录 .env 中填写企业 ID。")
     if not (config["contact_secret"] or config["app_secret"]):
         raise ValueError(
             "缺少客户联系 Secret：建议填写 WECOM_CONTACT_SECRET；"
@@ -305,7 +305,7 @@ def create_group_msg_template(access_token, config, chat_type, image_path=None, 
 
 
 def resolve_image_path(image_arg):
-    """支持绝对路径和相对于 v2/ 目录的路径。"""
+    """支持绝对路径和相对于当前分支根目录的路径。"""
     path = Path(image_arg)
     if not path.is_absolute():
         path = ROOT / path

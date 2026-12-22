@@ -3,11 +3,11 @@
 V2 独立的每日读经图片生成模块。
 
 本文件从 V1 的图片生成逻辑复制而来，但所有输出目录、日志目录都由 V2 自己管理：
-- 图片输出：v2/output/
-- 文本输出：v2/output/
-- 日志输出：v2/logs/daily_bible.log
+- 图片输出：output/
+- 文本输出：output/
+- 日志输出：logs/daily_bible.log
 
-V2 不导入、不调用 v1/ 下的任何文件。
+V2 不导入、不调用 v1 分支中的任何文件。
 """
 
 from bs4 import BeautifulSoup
@@ -17,7 +17,7 @@ import requests, re, os, datetime, sys, traceback
 # 读经内容网站首页。
 BASE = 'http://caipu360.vip/'
 
-# 当前文件位于 v2/ 目录，因此 ROOT 就是 V2 自己的目录。
+# 当前文件位于 v2 分支根目录，因此 ROOT 就是 V2 自己的目录。
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'output')
 LOG = os.path.join(ROOT, 'logs')
@@ -34,7 +34,7 @@ HEADERS = {
 
 
 def log(msg):
-    """打印日志，并追加写入 v2/logs/daily_bible.log。"""
+    """打印日志，并追加写入 logs/daily_bible.log。"""
     line = f"[{datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
     print(line, flush=True)
     with open(os.path.join(LOG, 'daily_bible.log'), 'a', encoding='utf-8') as f:

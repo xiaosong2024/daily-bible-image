@@ -6,7 +6,7 @@ V2 企业微信群机器人发送模块。
 - 企业微信群机器人 Webhook 发送图片；
 - 可选发送一段文字说明。
 
-配置文件：v2/.env
+配置文件：.env
     WECOM_WEBHOOK_URL=https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=xxx
 
 命令示例：
@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parent
 
 
 def load_env():
-    """读取 v2/.env；不覆盖系统环境变量。"""
+    """读取根目录 .env；不覆盖系统环境变量。"""
     env_path = ROOT / ".env"
     if not env_path.exists():
         return

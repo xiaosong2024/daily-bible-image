@@ -3,9 +3,9 @@
 V2 每日读经编排入口。
 
 V2 是独立版本：
-- 使用 v2/daily_bible.py 抓取、清洗、排版并生成图片；
-- 使用 v2/wecom_sender.py 通过企业微信群机器人发送；
-- 不导入、不调用 v1/ 下的任何文件。
+- 使用 daily_bible.py 抓取、清洗、排版并生成图片；
+- 使用 wecom_sender.py 通过企业微信群机器人发送；
+- 不导入、不调用 v1 分支中的任何文件。
 
 默认行为：
     python run_v2.py
@@ -52,28 +52,28 @@ from pathlib import Path
 # =========================
 # 2. 定义 V2 运行路径
 # =========================
-# ROOT 表示当前 run_v2.py 所在目录，也就是 v2/ 目录。
+# ROOT 表示当前 run_v2.py 所在目录，也就是 v2 分支根目录。
 # 使用 __file__ 可以避免因为启动命令所在目录不同而找不到文件。
 ROOT = Path(__file__).resolve().parent
 
-# LOG_DIR 是 V2 的日志目录：v2/logs/。
+# LOG_DIR 是 V2 的日志目录：logs/。
 LOG_DIR = ROOT / "logs"
 # exist_ok=True 表示目录已存在时不报错。
 LOG_DIR.mkdir(exist_ok=True)
 
-# ORCH_LOG 是编排入口自己的日志文件：v2/logs/run_v2.log。
+# ORCH_LOG 是编排入口自己的日志文件：logs/run_v2.log。
 ORCH_LOG = LOG_DIR / "run_v2.log"
 
-# GENERATOR 是 V2 自己的图片生成脚本：v2/daily_bible.py。
+# GENERATOR 是 V2 自己的图片生成脚本：daily_bible.py。
 GENERATOR = ROOT / "daily_bible.py"
 
-# SENDER 是实际负责调用企业微信群机器人的脚本：v2/wecom_sender.py。
+# SENDER 是实际负责调用企业微信群机器人的脚本：wecom_sender.py。
 SENDER = ROOT / "wecom_sender.py"
 
-# APP_SENDER 是企业微信自建应用消息脚本：v2/app_message_sender.py。
+# APP_SENDER 是企业微信自建应用消息脚本：app_message_sender.py。
 APP_SENDER = ROOT / "app_message_sender.py"
 
-# GROUP_SENDER 是企业微信客户联系企业群发脚本：v2/group_msg_sender.py。
+# GROUP_SENDER 是企业微信客户联系企业群发脚本：group_msg_sender.py。
 GROUP_SENDER = ROOT / "group_msg_sender.py"
 
 
@@ -86,7 +86,7 @@ def log(message):
 
     做两件事：
     1. 打印到控制台，方便人工运行时实时查看；
-    2. 追加写入 v2/logs/run_v2.log，方便事后排查。
+    2. 追加写入 logs/run_v2.log，方便事后排查。
     """
     # 拼接日志行，格式示例：[2026-12-22 13:30:00] 发送命令...
     line = f"[{datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {message}"
@@ -171,7 +171,7 @@ def parse_image_path(stdout):
     解析策略：
     1. 收集所有以 .png 结尾的行；
     2. 倒序检查，优先返回最后一个真实存在的文件；
-    3. 如果输出里没有解析到，则取 v2/output 目录中最新修改的 PNG。
+    3. 如果输出里没有解析到，则取 output 目录中最新修改的 PNG。
     """
     candidates = []
 
@@ -185,7 +185,7 @@ def parse_image_path(stdout):
         if os.path.isfile(path):
             return path
 
-    # 兜底：如果生成脚本输出格式变化，就从 V2 output 目录找最新图片。
+    # 兜底：如果生成脚本输出格式变化，就从根目录 output 找最新图片。
     output_dir = ROOT / "output"
     if output_dir.is_dir():
         png_files = [
@@ -253,7 +253,7 @@ def run_sender(image=None, text=None, skip_text=False, channel="webhook", chat_t
     env["PYTHONIOENCODING"] = "utf-8"
 
     # 启动子进程执行发送脚本。
-    # cwd 设置为 v2/ 目录，保证脚本内部的相对路径和 .env 读取位置正确。
+    # cwd 设置为当前分支根目录，保证脚本内部的相对路径和 .env 读取位置正确。
     p = subprocess.run(
         cmd,
         cwd=str(ROOT),
@@ -286,7 +286,7 @@ def resolve_existing_image(image_arg: str) -> Path:
     """
     把命令行传入的图片路径解析为绝对路径，并检查文件是否存在。
 
-    相对路径默认相对于 v2/ 目录解析，而不是终端当前目录。
+    相对路径默认相对于当前分支根目录解析，而不是终端当前目录。
     """
     image_path = Path(image_arg)
     if not image_path.is_absolute():

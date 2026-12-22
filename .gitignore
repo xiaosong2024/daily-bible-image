@@ -1,15 +1,8 @@
 __pycache__/
 *.pyc
+logs/
+output/
 .env
 *.log
 .venv/
 venv/
-
-# V1 运行产物
-v1/logs/
-v1/screenshots/
-v1/output/
-
-# V2 运行产物
-v2/logs/
-v2/output/

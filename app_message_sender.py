@@ -7,7 +7,7 @@ V2 企业微信自建应用消息发送模块。
 - 成员可在企业微信 App 中接收，也可在已关注「微信插件」的个人微信中接收提醒；
 - 本模块只负责发送到企业微信成员，不会自动转发到个人微信好友或外部群。
 
-配置文件：v2/.env
+配置文件：.env
     WECOM_CORPID=企业ID
     WECOM_CORPSECRET=自建应用 Secret
     WECOM_AGENTID=自建应用 AgentId
@@ -31,10 +31,10 @@ import uuid
 from pathlib import Path
 
 # 复用 V2 自己的群机器人发送模块中的图片压缩能力。
-# 这仍然是 v2/ 内部复用，不导入、不调用 v1/。
+# 这仍然是 V2 分支内部复用，不导入、不调用 v1 分支。
 from wecom_sender import prepare_image_bytes
 
-# ROOT 固定为当前脚本所在的 v2/ 目录，保证从任意工作目录启动都能读取 .env。
+# ROOT 固定为当前脚本所在的 v2 分支根目录，保证从任意工作目录启动都能读取 .env。
 ROOT = Path(__file__).resolve().parent
 
 # 企业微信 API 基础地址。
@@ -48,7 +48,7 @@ _token_cache = {"value": "", "expires_at": 0.0}
 
 
 def load_env():
-    """读取 v2/.env；已经存在的系统环境变量不会被覆盖。"""
+    """读取根目录 .env；已经存在的系统环境变量不会被覆盖。"""
     env_path = ROOT / ".env"
     if not env_path.exists():
         return
@@ -81,7 +81,7 @@ def get_config():
         raise ValueError(
             "缺少企业微信自建应用配置: "
             + ", ".join(missing)
-            + "。请在 v2/.env 中填写 WECOM_CORPID、WECOM_CORPSECRET、WECOM_AGENTID、WECOM_TOUSER。"
+            + "。请在根目录 .env 中填写 WECOM_CORPID、WECOM_CORPSECRET、WECOM_AGENTID、WECOM_TOUSER。"
         )
 
     # AgentId 接口要求整型；这里保留字符串用于请求体，发送前做一次格式校验。
@@ -293,7 +293,7 @@ def send_image_message(access_token, config, image_path):
 
 
 def resolve_image_path(image_arg):
-    """支持绝对路径和相对于 v2/ 目录的路径。"""
+    """支持绝对路径和相对于当前分支根目录的路径。"""
     path = Path(image_arg)
     if not path.is_absolute():
         path = ROOT / path
